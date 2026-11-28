@@ -30,6 +30,7 @@ public class frmDangkyUser extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        buttonGroup1 = new javax.swing.ButtonGroup();
         txtusername = new javax.swing.JTextField();
         txtduongdan = new javax.swing.JTextField();
         jLabel1 = new javax.swing.JLabel();
@@ -54,11 +55,14 @@ public class frmDangkyUser extends javax.swing.JFrame {
 
         jLabel4.setText("Đường dẫn");
 
+        buttonGroup1.add(cboread);
         cboread.setText("Read");
         cboread.addActionListener(this::cboreadActionPerformed);
 
+        buttonGroup1.add(cbofull);
         cbofull.setText("Full");
 
+        buttonGroup1.add(cbowrite);
         cbowrite.setText("Write");
 
         btndangki.setText("Đăng kí");
@@ -144,23 +148,40 @@ public class frmDangkyUser extends javax.swing.JFrame {
     }//GEN-LAST:event_txtpasswordActionPerformed
 
     private void btndangkiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btndangkiActionPerformed
-        String username = txtusername.getText();
-        String password = new String(txtpassword.getPassword());
-        String duongdan = txtduongdan.getText();
+        String username = txtusername.getText().trim();
+        String password = new String(txtpassword.getPassword()).trim();
+        String duongdan = txtduongdan.getText().trim();
         int quyen;
         if (cboread.isSelected()) {
             quyen = 0;
         } else if (cbowrite.isSelected()) {
             quyen = 1;
-        } else {
+        } else if (cbofull.isSelected()) {
             quyen = 2;
+        } else {
+            JOptionPane.showMessageDialog(null, "Vui lòng chọn quyền!");
+            return;
         }
+
+        if (username.isEmpty() || password.isEmpty() || duongdan.isEmpty()) {
+            JOptionPane.showMessageDialog(null, "Không được để trống thông tin!");
+            return;
+        }
+        if (username.length() < 3 || username.length() > 50) {
+            JOptionPane.showMessageDialog(null, "Username phải từ 3 đến 50 ký tự!");
+            return;
+        }
+        if (password.length() < 6 || password.length() > 100) {
+            JOptionPane.showMessageDialog(null, "Password phải từ 6 đến 100 ký tự!");
+            return;
+        }
+
         DBAccess acc = new DBAccess();
-        int kq = acc.Update("insert into taikhoan values('" + username + "','" + password + "','" + duongdan + "'," + quyen + ")");
-        if (kq != 0) // đoạn này nên đổi thành kq > 0 vì bên database nếu có lỗi sẽ trả về -1, nếu là -1 thì vẫn sẽ trả về đăng kí thành công kể cả database bị lỗi
+        int kq = acc.insertTaiKhoan(username, password, duongdan, quyen);
+        if (kq > 0)
             JOptionPane.showMessageDialog(null, "Đăng ký User thành công.");
         else
-            JOptionPane.showMessageDialog(null, "Đăng ký thất bại!");
+            JOptionPane.showMessageDialog(null, "Đăng ký thất bại! Username có thể đã tồn tại hoặc dữ liệu không hợp lệ.");
     }//GEN-LAST:event_btndangkiActionPerformed
 
     /**
@@ -191,6 +212,7 @@ public class frmDangkyUser extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btndangki;
     private javax.swing.JButton btnthoai;
+    private javax.swing.ButtonGroup buttonGroup1;
     private javax.swing.JRadioButton cbofull;
     private javax.swing.JRadioButton cboread;
     private javax.swing.JRadioButton cbowrite;
