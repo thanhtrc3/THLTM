@@ -1,24 +1,24 @@
 package com.mycompany.thuchang1;
 
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-import java.sql.*;
-import javax.swing.*;
-/**
- *
- * @author VITUS
- */
+import java.sql.Connection;
+import java.sql.DriverManager;
+import javax.swing.JOptionPane;
+
 public class MyConnection {
+
     public Connection getConnection() {
+
         try {
-            Class.forName("com.mysql.jdbc.Driver"); //.newInstance();
-            String URL = "jdbc:mysql://localhost/quanlytaikhoan?user=root&password=";
-            Connection con = DriverManager.getConnection(URL);
+            Class.forName("org.postgresql.Driver");
+            String url = "jdbc:postgresql://localhost:5432/postgres";
+            String user = "postgres";
+            String password = "123456"; 
+            Connection con = DriverManager.getConnection(url,user,password);
+            System.out.println("Ket noi thanh cong");
             return con;
+
         } catch (Exception ex) {
-            JOptionPane.showMessageDialog(null, ex.toString(), "Loi", JOptionPane.ERROR_MESSAGE);
+            JOptionPane.showMessageDialog(null,ex.toString(),"Lỗi",JOptionPane.ERROR_MESSAGE);
             return null;
         }
     }
