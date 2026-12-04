@@ -98,16 +98,21 @@ public class frmDangNhap extends javax.swing.JFrame {
 
     private void btndangnhapActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btndangnhapActionPerformed
         try {
-        String username = txtusername.getText();
-        String password = new String(txtpassword.getPassword());
+        String username = txtusername.getText().trim();
+        String password = new String(txtpassword.getPassword()).trim();
+        if (username.isEmpty() || password.isEmpty()) {
+            JOptionPane.showMessageDialog(null, "Vui lòng nhập đầy đủ username và password!");
+            return;
+        }
         DBAccess acc = new DBAccess();
-        ResultSet rs = acc.Query("select * from taikhoan where username='" + username + "' and password='" + password + "'");
-        if (rs.next()) {
+        ResultSet rs = acc.login(username, password);
+        if (rs != null && rs.next()) {
             JOptionPane.showMessageDialog(null, "Đăng nhập thành công!");
         } else {
             JOptionPane.showMessageDialog(null, "Đăng nhập thất bại!");
         }
     } catch (Exception e) {
+        JOptionPane.showMessageDialog(null, "Đăng nhập thất bại!");
     }
     }//GEN-LAST:event_btndangnhapActionPerformed
         
