@@ -19,7 +19,8 @@ public class Bai2_3_1 extends javax.swing.JFrame {
     private final List<PhanSo> danhSach = new ArrayList<>();
 
     /**
-     * Creates new form Bai2_3_1
+     * Khởi tạo cửa sổ quản lý phân số.
+     * Gọi initComponents() và khóa chế độ sửa của vùng hiển thị kết quả.
      */
     public Bai2_3_1() {
         initComponents();
@@ -93,6 +94,10 @@ public class Bai2_3_1 extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Tạo danh sách".
+     * Đọc số lượng phân số, tạo ngẫu nhiên các phân số và hiển thị danh sách.
+     */
     private void btndanhsachActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btndanhsachActionPerformed
         try {
             int soLuong = Integer.parseInt(txtslphanso.getText().trim());
@@ -116,6 +121,10 @@ public class Bai2_3_1 extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_btndanhsachActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Mẫu nguyên tố".
+     * Lọc và hiển thị các phân số có mẫu là số nguyên tố.
+     */
     private void btnmaunguyentoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnmaunguyentoActionPerformed
         if (danhSach.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Hãy tạo danh sách phân số trước!");
@@ -136,6 +145,12 @@ public class Bai2_3_1 extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_btnmaunguyentoActionPerformed
 
+    /**
+     * Hiển thị danh sách phân số lên vùng văn bản, mỗi phân số một dòng
+     * kèm số thứ tự.
+     *
+     * @param danhSachHienThi danh sách phân số cần hiển thị
+     */
     private void hienThiDanhSach(List<PhanSo> danhSachHienThi) {
         StringBuilder ketQua = new StringBuilder();
         for (int i = 0; i < danhSachHienThi.size(); i++) {
@@ -148,7 +163,10 @@ public class Bai2_3_1 extends javax.swing.JFrame {
     }
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

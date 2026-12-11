@@ -13,6 +13,10 @@ public class DBAccess {
     private Connection con;
     private Statement stmt;
 
+    /**
+     * Khởi tạo đối tượng DBAccess.
+     * Mở kết nối tới CSDL PostgreSQL và tạo Statement để thực thi câu lệnh SQL.
+     */
     public DBAccess() {
         try {
             MyConnection mycon = new MyConnection();
@@ -22,6 +26,12 @@ public class DBAccess {
         }
     }
 
+    /**
+     * Thực thi câu lệnh SQL cập nhật dữ liệu (INSERT, UPDATE, DELETE).
+     *
+     * @param str câu lệnh SQL cần thực thi
+     * @return số dòng bị ảnh hưởng, hoặc -1 nếu xảy ra lỗi
+     */
     public int Update(String str) {
         try {
             int i = stmt.executeUpdate(str);
@@ -31,6 +41,15 @@ public class DBAccess {
         }
     }
 
+    /**
+     * Thêm một tài khoản mới vào bảng taikhoan.
+     *
+     * @param username tên đăng nhập
+     * @param password mật khẩu
+     * @param duongdan đường dẫn lưu trữ của người dùng
+     * @param quyen quyền sử dụng (0: Read, 1: Write, 2: Full)
+     * @return số dòng được thêm, hoặc -1 nếu thất bại
+     */
     public int insertTaiKhoan(String username, String password, String duongdan, int quyen) {
         if (con == null) {
             return -1;
@@ -47,6 +66,13 @@ public class DBAccess {
         }
     }
 
+    /**
+     * Kiểm tra thông tin đăng nhập của người dùng.
+     *
+     * @param username tên đăng nhập
+     * @param password mật khẩu
+     * @return ResultSet chứa username nếu đúng, ngược lại trả về null
+     */
     public ResultSet login(String username, String password) {
         if (con == null) {
             return null;
@@ -62,6 +88,12 @@ public class DBAccess {
         }
     }
 
+    /**
+     * Thực thi câu lệnh SQL truy vấn dữ liệu.
+     *
+     * @param srt câu lệnh SQL cần thực thi
+     * @return ResultSet chứa kết quả truy vấn, hoặc null nếu xảy ra lỗi
+     */
     public ResultSet Query(String srt) {
         try {
             ResultSet rs = stmt.executeQuery(srt);

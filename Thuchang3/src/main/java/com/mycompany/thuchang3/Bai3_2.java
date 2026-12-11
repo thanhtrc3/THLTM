@@ -13,7 +13,8 @@ public class Bai3_2 extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Bai3_2.class.getName());
 
     /**
-     * Creates new form Bai3_
+     * Khởi tạo cửa sổ chính của chương trình.
+     * Gọi initComponents() để tạo menu và các thành phần giao diện.
      */
     public Bai3_2() {
         initComponents();
@@ -98,40 +99,68 @@ public class Bai3_2 extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Thoát".
+     * Kết thúc toàn bộ chương trình.
+     */
     private void mniThoatActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mniThoatActionPerformed
         System.exit(0);
     }//GEN-LAST:event_mniThoatActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Kiểm tra IP".
+     * Mở cửa sổ kiểm tra địa chỉ IP.
+     */
     private void mniKiemTraIPActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mniKiemTraIPActionPerformed
         frmKiemtraip form = new frmKiemtraip();
         form.setLocationRelativeTo(this);
         form.setVisible(true);
     }//GEN-LAST:event_mniKiemTraIPActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Tìm IP của tên miền".
+     * Mở cửa sổ tìm IP của tên miền.
+     */
     private void mniTimIPCuaTenMienActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mniTimIPCuaTenMienActionPerformed
         frmTimIP form = new frmTimIP();
         form.setLocationRelativeTo(this);
         form.setVisible(true);
     }//GEN-LAST:event_mniTimIPCuaTenMienActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Tìm tên miền của IP".
+     * Mở cửa sổ tìm tên miền từ địa chỉ IP.
+     */
     private void mniTimTenMienCuaIPActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mniTimTenMienCuaIPActionPerformed
         frmTimTenMien form = new frmTimTenMien();
         form.setLocationRelativeTo(this);
         form.setVisible(true);
     }//GEN-LAST:event_mniTimTenMienCuaIPActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Tìm IP của máy cục bộ".
+     * Mở cửa sổ tìm IP của máy cục bộ.
+     */
     private void mniTimIPMayCucBoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mniTimIPMayCucBoActionPerformed
         frmTimIPMayCucBo form = new frmTimIPMayCucBo();
         form.setLocationRelativeTo(this);
         form.setVisible(true);
     }//GEN-LAST:event_mniTimIPMayCucBoActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Kiểm tra loại IP".
+     * Mở cửa sổ kiểm tra loại địa chỉ IP.
+     */
     private void mniKiemTraIP2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mniKiemTraIP2ActionPerformed
         frmKiemTraLoaiIP form = new frmKiemTraLoaiIP();
         form.setLocationRelativeTo(this);
         form.setVisible(true);
     }//GEN-LAST:event_mniKiemTraIP2ActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Kiểm tra 2 tên miền".
+     * Mở cửa sổ kiểm tra IP của hai tên miền.
+     */
     private void mniKiemTra2TenMienActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mniKiemTra2TenMienActionPerformed
         frmKiemTra2TenMien form = new frmKiemTra2TenMien();
         form.setLocationRelativeTo(this);
@@ -139,7 +168,10 @@ public class Bai3_2 extends javax.swing.JFrame {
     }//GEN-LAST:event_mniKiemTra2TenMienActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

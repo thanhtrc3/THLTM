@@ -21,7 +21,8 @@ public class frmFile extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmFile.class.getName());
 
     /**
-     * Creates new form frmFile
+     * Khởi tạo cửa sổ đọc/ghi file.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmFile() {
         initComponents();
@@ -126,6 +127,10 @@ public class frmFile extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Đọc File nhị phân".
+     * Đọc file theo tên đã nhập và hiển thị nội dung dưới dạng chuỗi.
+     */
     private void btDocFileNhiPhanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btDocFileNhiPhanActionPerformed
         byte a[];
         File file;
@@ -143,6 +148,10 @@ public class frmFile extends javax.swing.JFrame {
     }//GEN-LAST:event_btDocFileNhiPhanActionPerformed
 
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Ghi File nhị phân".
+     * Ghi chuỗi đã nhập vào file nhị phân theo tên file đã nhập.
+     */
     private void btVietFileNhiPhanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btVietFileNhiPhanActionPerformed
         byte a[] = new byte[20];
         File file;
@@ -163,6 +172,10 @@ public class frmFile extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_btVietFileNhiPhanActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Ghi File văn bản".
+     * Ghi chuỗi đã nhập vào file văn bản theo tên file đã nhập.
+     */
     private void btVietFileVanBanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btVietFileVanBanActionPerformed
         try (FileWriter fw = new FileWriter(txtFileName.getText())) {
             fw.write(txtNhapChuoi.getText());
@@ -172,6 +185,10 @@ public class frmFile extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_btVietFileVanBanActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Đọc File văn bản".
+     * Đọc nội dung file văn bản theo tên file đã nhập và hiển thị.
+     */
     private void btDocFileVanBanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btDocFileVanBanActionPerformed
         try (FileReader fr = new FileReader(txtFileName.getText())) {
             StringBuilder sb = new StringBuilder();
@@ -187,7 +204,10 @@ public class frmFile extends javax.swing.JFrame {
     }//GEN-LAST:event_btDocFileVanBanActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

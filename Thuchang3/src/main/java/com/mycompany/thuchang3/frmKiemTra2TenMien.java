@@ -19,7 +19,8 @@ public class frmKiemTra2TenMien extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmKiemTra2TenMien.class.getName());
 
     /**
-     * Creates new form frmKiemTra2TenMien
+     * Khởi tạo cửa sổ kiểm tra IP của hai tên miền.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmKiemTra2TenMien() {
         initComponents();
@@ -99,6 +100,11 @@ public class frmKiemTra2TenMien extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Kiểm tra".
+     * So sánh tập địa chỉ IP của hai tên miền và thông báo
+     * chúng có trùng nhau hay không.
+     */
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
         String domain1 = txttenmien1.getText().trim();
         String domain2 = txttenmien2.getText().trim();
@@ -124,12 +130,19 @@ public class frmKiemTra2TenMien extends javax.swing.JFrame {
                 e -> JOptionPane.showMessageDialog(this, "Không tìm thấy tên miền!"));
     }//GEN-LAST:event_jButton1ActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Thoát".
+     * Đóng cửa sổ hiện tại và giải phóng tài nguyên của nó.
+     */
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
         this.dispose();
     }//GEN-LAST:event_jButton2ActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

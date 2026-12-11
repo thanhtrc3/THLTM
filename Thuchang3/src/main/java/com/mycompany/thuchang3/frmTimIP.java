@@ -17,7 +17,8 @@ public class frmTimIP extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmTimIP.class.getName());
 
     /**
-     * Creates new form frmTimIP
+     * Khởi tạo cửa sổ tìm IP của tên miền.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmTimIP() {
         initComponents();
@@ -90,6 +91,11 @@ public class frmTimIP extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Tìm IP".
+     * Tìm tất cả địa chỉ IP của tên miền nhập vào và hiển thị
+     * lên danh sách (chạy ở luồng nền).
+     */
     private void btnTimIPActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnTimIPActionPerformed
         String domain = txttenmien.getText().trim();
 
@@ -113,12 +119,19 @@ public class frmTimIP extends javax.swing.JFrame {
                 });
     }//GEN-LAST:event_btnTimIPActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Thoát".
+     * Đóng cửa sổ hiện tại và giải phóng tài nguyên của nó.
+     */
     private void btnThoatActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnThoatActionPerformed
         this.dispose();
     }//GEN-LAST:event_btnThoatActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

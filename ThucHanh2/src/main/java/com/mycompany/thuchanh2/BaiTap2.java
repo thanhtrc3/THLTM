@@ -11,6 +11,13 @@ import java.util.Scanner;
 
 public class BaiTap2 {
 
+    /**
+     * Chương trình chính.
+     * Đọc file do người dùng nhập vào, tách nội dung thành các đoạn 100 byte
+     * và ghi kết quả ra file Mang.txt.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Nhap duong dan tap tin: ");

@@ -6,6 +6,11 @@ import javax.swing.JOptionPane;
 
 public class MyConnection {
 
+    /**
+     * Tạo kết nối tới CSDL PostgreSQL chạy trên máy cục bộ.
+     *
+     * @return đối tượng Connection nếu kết nối thành công, ngược lại trả về null
+     */
     public Connection getConnection() {
 
         try {

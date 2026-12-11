@@ -16,7 +16,8 @@ public class frmTimTenMien extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmTimTenMien.class.getName());
 
     /**
-     * Creates new form frmTimTenMien
+     * Khởi tạo cửa sổ tìm tên miền từ địa chỉ IP.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmTimTenMien() {
         initComponents();
@@ -95,6 +96,11 @@ public class frmTimTenMien extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Tìm tên miền".
+     * Kiểm tra IP hợp lệ rồi tìm tên miền tương ứng bằng phân giải ngược
+     * và hiển thị kết quả.
+     */
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
         String ip = txtIP.getText().trim();
 
@@ -121,12 +127,19 @@ public class frmTimTenMien extends javax.swing.JFrame {
                 });
     }//GEN-LAST:event_jButton1ActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Thoát".
+     * Đóng cửa sổ hiện tại và giải phóng tài nguyên của nó.
+     */
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
         this.dispose();
     }//GEN-LAST:event_jButton2ActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

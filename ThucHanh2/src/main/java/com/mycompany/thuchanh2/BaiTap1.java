@@ -10,6 +10,13 @@ import java.util.Random;
 
 public class BaiTap1 {
 
+    /**
+     * Chương trình chính.
+     * Tạo ngẫu nhiên 10 phân số, ghi vào file phanso.dat, sau đó đọc lại
+     * và in ra các phân số có mẫu là số nguyên tố.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
+     */
     public static void main(String[] args) {
         String tenFile = "phanso.dat";
         Random rd = new Random();

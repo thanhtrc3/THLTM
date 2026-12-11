@@ -15,7 +15,8 @@ public class frmDangkyUser extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmDangkyUser.class.getName());
 
     /**
-     * Creates new form FrmDangkyUser
+     * Khởi tạo cửa sổ đăng ký tài khoản.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmDangkyUser() {
         initComponents();
@@ -135,18 +136,35 @@ public class frmDangkyUser extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn một mức quyền.
+     * Hiện chưa xử lý gì.
+     */
     private void cboreadActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cboreadActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_cboreadActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Thoát".
+     * Đóng cửa sổ đăng ký hiện tại và giải phóng tài nguyên.
+     */
     private void btnthoaiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnthoaiActionPerformed
         dispose();
     }//GEN-LAST:event_btnthoaiActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn Enter trong ô password.
+     * Hiện chưa xử lý gì.
+     */
     private void txtpasswordActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtpasswordActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_txtpasswordActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Đăng kí".
+     * Kiểm tra dữ liệu nhập, xác định quyền được chọn
+     * và thêm tài khoản mới vào CSDL.
+     */
     private void btndangkiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btndangkiActionPerformed
         String username = txtusername.getText().trim();
         String password = new String(txtpassword.getPassword()).trim();
@@ -185,7 +203,10 @@ public class frmDangkyUser extends javax.swing.JFrame {
     }//GEN-LAST:event_btndangkiActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

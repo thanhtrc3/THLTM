@@ -16,7 +16,8 @@ public class frmTimIPMayCucBo extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmTimIPMayCucBo.class.getName());
 
     /**
-     * Creates new form frmTimIPMayCucBo
+     * Khởi tạo cửa sổ tìm IP của máy cục bộ.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmTimIPMayCucBo() {
         initComponents();
@@ -83,6 +84,10 @@ public class frmTimIPMayCucBo extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Tìm IP".
+     * Lấy địa chỉ IP của máy cục bộ và hiển thị (chạy ở luồng nền).
+     */
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
         Async.run(jButton1,
                 () -> InetAddress.getLocalHost().getHostAddress(),
@@ -90,12 +95,19 @@ public class frmTimIPMayCucBo extends javax.swing.JFrame {
                 e -> JOptionPane.showMessageDialog(this, "Lỗi: " + e.getMessage()));
     }//GEN-LAST:event_jButton1ActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Thoát".
+     * Đóng cửa sổ hiện tại và giải phóng tài nguyên của nó.
+     */
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
         this.dispose();
     }//GEN-LAST:event_jButton2ActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

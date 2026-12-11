@@ -25,7 +25,8 @@ public class Bai2_3_2 extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Bai2_3_2.class.getName());
 
     /**
-     * Creates new form Bai2_3_2
+     * Khởi tạo cửa sổ đọc file và tách mảng.
+     * Gọi initComponents() và khóa chế độ sửa của vùng hiển thị nội dung.
      */
     public Bai2_3_2() {
         initComponents();
@@ -105,6 +106,10 @@ public class Bai2_3_2 extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Chọn File".
+     * Mở hộp thoại chọn file và hiển thị đường dẫn của file được chọn.
+     */
     private void btnChonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnChonActionPerformed
         JFileChooser chooser = new JFileChooser();
         if (chooser.showOpenDialog(this) == JFileChooser.APPROVE_OPTION) {
@@ -113,6 +118,11 @@ public class Bai2_3_2 extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_btnChonActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Đọc File".
+     * Đọc file đã chọn, tách nội dung thành các đoạn 100 byte,
+     * ghi ra Mang.txt và hiển thị kết quả.
+     */
     private void btnDocFileActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnDocFileActionPerformed
         String duongDan = txtDuongDanFile.getText().trim();
         if (duongDan.isEmpty()) {
@@ -173,6 +183,10 @@ public class Bai2_3_2 extends javax.swing.JFrame {
                 "Đã tách thành " + cacDoan.size() + " đoạn và ghi vào Mang.txt");
     }//GEN-LAST:event_btnDocFileActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Đọc Mang.txt".
+     * Đọc và hiển thị nội dung file Mang.txt.
+     */
     private void btnDocMangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnDocMangActionPerformed
         try (FileReader fr = new FileReader("Mang.txt")) {
             StringBuilder noiDung = new StringBuilder();
@@ -190,7 +204,10 @@ public class Bai2_3_2 extends javax.swing.JFrame {
     }//GEN-LAST:event_btnDocMangActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         try {

@@ -16,7 +16,8 @@ public class frmDangNhap extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmDangNhap.class.getName());
 
     /**
-     * Creates new form FrmDangNhap
+     * Khởi tạo cửa sổ đăng nhập.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmDangNhap() {
         initComponents();
@@ -96,6 +97,11 @@ public class frmDangNhap extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Đăng nhập".
+     * Đọc username/password, kiểm tra dữ liệu và xác thực với CSDL,
+     * sau đó thông báo kết quả đăng nhập.
+     */
     private void btndangnhapActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btndangnhapActionPerformed
         try {
         String username = txtusername.getText().trim();
@@ -116,16 +122,27 @@ public class frmDangNhap extends javax.swing.JFrame {
     }
     }//GEN-LAST:event_btndangnhapActionPerformed
         
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Thoát".
+     * Đóng cửa sổ đăng nhập hiện tại và giải phóng tài nguyên.
+     */
     private void btnthoaiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnthoaiActionPerformed
         dispose();
     }//GEN-LAST:event_btnthoaiActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn Enter trong ô password.
+     * Hiện chưa xử lý gì.
+     */
     private void txtpasswordActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtpasswordActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_txtpasswordActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

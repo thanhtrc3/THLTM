@@ -19,7 +19,8 @@ public class frmThuMuc extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmThuMuc.class.getName());
 
     /**
-     * Creates new form frmThuMuc
+     * Khởi tạo cửa sổ liệt kê thư mục.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmThuMuc() {
         initComponents();
@@ -105,6 +106,10 @@ public class frmThuMuc extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Chọn đường dẫn".
+     * Mở hộp thoại chọn thư mục và hiển thị đường dẫn tuyệt đối.
+     */
     private void btnFileActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnFileActionPerformed
         fcPath.setFileSelectionMode(JFileChooser.DIRECTORIES_ONLY);
         if (fcPath.showOpenDialog(this) == JFileChooser.APPROVE_OPTION) {
@@ -116,6 +121,10 @@ public class frmThuMuc extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_btnFileActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Liệt kê danh sách file".
+     * Liệt kê các file trong thư mục, lọc theo ký tự nếu người dùng có nhập.
+     */
     private void btnlietkeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnlietkeActionPerformed
         File dir = new File(txtpath.getText());
         String kytu = txtkytu.getText().trim();
@@ -136,7 +145,10 @@ public class frmThuMuc extends javax.swing.JFrame {
     }//GEN-LAST:event_btnlietkeActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

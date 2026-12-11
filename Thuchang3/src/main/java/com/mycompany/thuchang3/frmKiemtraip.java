@@ -15,7 +15,8 @@ public class frmKiemtraip extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmKiemtraip.class.getName());
 
     /**
-     * Creates new form frmKiemtraip
+     * Khởi tạo cửa sổ kiểm tra địa chỉ IP.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmKiemtraip() {
         initComponents();
@@ -81,6 +82,11 @@ public class frmKiemtraip extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Kiểm tra".
+     * Kiểm tra chuỗi nhập vào là IPv4, IPv6 hay không hợp lệ
+     * và thông báo kết quả.
+     */
     private void btnKiemTraActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnKiemTraActionPerformed
         String ip = txtIP.getText().trim();
 
@@ -101,12 +107,19 @@ public class frmKiemtraip extends javax.swing.JFrame {
         JOptionPane.showMessageDialog(this, "Địa chỉ IP của bạn nhập sai!!!");
     }//GEN-LAST:event_btnKiemTraActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Thoát".
+     * Đóng cửa sổ hiện tại và giải phóng tài nguyên của nó.
+     */
     private void btnThoatActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnThoatActionPerformed
         this.dispose();
     }//GEN-LAST:event_btnThoatActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

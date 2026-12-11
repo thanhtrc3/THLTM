@@ -16,7 +16,8 @@ public class frmKiemTraLoaiIP extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmKiemTraLoaiIP.class.getName());
 
     /**
-     * Creates new form frmKiemTraLoaiIP
+     * Khởi tạo cửa sổ kiểm tra loại địa chỉ IP.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmKiemTraLoaiIP() {
         initComponents();
@@ -93,6 +94,11 @@ public class frmKiemTraLoaiIP extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Kiểm tra".
+     * Phân loại địa chỉ IP nhập vào (localhost, multicast, loopback
+     * hoặc bình thường) và hiển thị kết quả.
+     */
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
         String input = txtIP.getText().trim();
 
@@ -119,12 +125,19 @@ public class frmKiemTraLoaiIP extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_jButton1ActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng nhấn nút "Thoát".
+     * Đóng cửa sổ hiện tại và giải phóng tài nguyên của nó.
+     */
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
         this.dispose();
     }//GEN-LAST:event_jButton2ActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */

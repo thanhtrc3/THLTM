@@ -13,7 +13,8 @@ public class frmMain extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmMain.class.getName());
 
     /**
-     * Creates new form FrmMain
+     * Khởi tạo cửa sổ chính của chương trình.
+     * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
     public frmMain() {
         initComponents();
@@ -68,22 +69,37 @@ public class frmMain extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Đăng kí".
+     * Mở cửa sổ đăng ký tài khoản.
+     */
     private void jMenuItem1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem1ActionPerformed
         frmDangkyUser obj = new frmDangkyUser();
         obj.setVisible(true);
     }//GEN-LAST:event_jMenuItem1ActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Đăng nhập".
+     * Mở cửa sổ đăng nhập.
+     */
     private void jMenuItem2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem2ActionPerformed
         frmDangNhap obj = new frmDangNhap();
         obj.setVisible(true);
     }//GEN-LAST:event_jMenuItem2ActionPerformed
 
+    /**
+     * Xử lý sự kiện khi người dùng chọn menu "Thoát".
+     * Kết thúc toàn bộ chương trình.
+     */
     private void jMenuItem3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem3ActionPerformed
         System.exit(0);
     }//GEN-LAST:event_jMenuItem3ActionPerformed
 
     /**
-     * @param args the command line arguments
+     * Điểm bắt đầu của chương trình.
+     * Thiết lập giao diện Nimbus (nếu có) và hiển thị cửa sổ chính.
+     *
+     * @param args tham số dòng lệnh, không được sử dụng
      */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */
