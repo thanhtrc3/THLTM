@@ -23,67 +23,69 @@
   <Layout>
     <DimensionLayout dim="0">
       <Group type="103" groupAlignment="0" attributes="0">
-          <Group type="102" alignment="0" attributes="0">
-              <EmptySpace min="-2" pref="23" max="-2" attributes="0"/>
+          <Group type="102" attributes="0">
+              <EmptySpace min="-2" pref="28" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
                   <Group type="102" alignment="0" attributes="0">
                       <Group type="103" groupAlignment="0" max="-2" attributes="0">
                           <Component id="btDocFileNhiPhan" max="32767" attributes="0"/>
-                          <Component id="btDocFileVanBan" min="-2" pref="122" max="-2" attributes="0"/>
+                          <Component id="btDocFileVanBan" min="-2" pref="143" max="-2" attributes="0"/>
                       </Group>
-                      <EmptySpace min="-2" pref="58" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="51" max="-2" attributes="0"/>
                       <Group type="103" groupAlignment="0" max="-2" attributes="0">
                           <Component id="btVietFileNhiPhan" max="32767" attributes="0"/>
-                          <Component id="btVietFileVanBan" min="-2" pref="118" max="-2" attributes="0"/>
+                          <Component id="btVietFileVanBan" min="-2" pref="138" max="-2" attributes="0"/>
                       </Group>
                   </Group>
                   <Group type="102" alignment="0" attributes="0">
-                      <Group type="103" groupAlignment="1" attributes="0">
-                          <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
-                          <Component id="jLabel2" alignment="0" min="-2" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="103" alignment="0" groupAlignment="1" attributes="0">
+                              <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                              <Component id="jLabel2" alignment="0" min="-2" max="-2" attributes="0"/>
+                          </Group>
                           <Component id="jLabel3" alignment="0" min="-2" max="-2" attributes="0"/>
                       </Group>
-                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <EmptySpace max="-2" attributes="0"/>
                       <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="txtFileName" min="-2" pref="191" max="-2" attributes="0"/>
-                          <Component id="txtNhapChuoi" min="-2" pref="191" max="-2" attributes="0"/>
-                          <Component id="txtNoiDungFile" min="-2" pref="191" max="-2" attributes="0"/>
+                          <Component id="txtFileName" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtNhapChuoi" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtNoiDungFile" alignment="0" max="32767" attributes="0"/>
                       </Group>
                   </Group>
               </Group>
-              <EmptySpace pref="36" max="32767" attributes="0"/>
+              <EmptySpace min="-2" pref="29" max="-2" attributes="0"/>
           </Group>
       </Group>
     </DimensionLayout>
     <DimensionLayout dim="1">
       <Group type="103" groupAlignment="0" attributes="0">
           <Group type="102" alignment="0" attributes="0">
-              <EmptySpace min="-2" pref="19" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="31" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="3" attributes="0">
                   <Component id="jLabel1" alignment="3" min="-2" max="-2" attributes="0"/>
                   <Component id="txtFileName" alignment="3" min="-2" max="-2" attributes="0"/>
               </Group>
               <EmptySpace max="-2" attributes="0"/>
-              <Group type="103" groupAlignment="3" attributes="0">
-                  <Component id="jLabel2" alignment="3" min="-2" max="-2" attributes="0"/>
-                  <Component id="txtNhapChuoi" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="jLabel2" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtNhapChuoi" alignment="0" min="-2" max="-2" attributes="0"/>
               </Group>
-              <EmptySpace min="-2" pref="33" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="44" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="3" attributes="0">
                   <Component id="jLabel3" alignment="3" min="-2" max="-2" attributes="0"/>
                   <Component id="txtNoiDungFile" alignment="3" min="-2" max="-2" attributes="0"/>
               </Group>
-              <EmptySpace min="-2" pref="26" max="-2" attributes="0"/>
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Component id="btDocFileNhiPhan" min="-2" max="-2" attributes="0"/>
-                  <Component id="btVietFileNhiPhan" alignment="0" min="-2" max="-2" attributes="0"/>
-              </Group>
               <EmptySpace type="separate" max="-2" attributes="0"/>
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Component id="btVietFileVanBan" alignment="0" min="-2" max="-2" attributes="0"/>
-                  <Component id="btDocFileVanBan" min="-2" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="btDocFileNhiPhan" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="btVietFileNhiPhan" alignment="3" min="-2" max="-2" attributes="0"/>
               </Group>
-              <EmptySpace pref="23" max="32767" attributes="0"/>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="btVietFileVanBan" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="btDocFileVanBan" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace pref="32" max="32767" attributes="0"/>
           </Group>
       </Group>
     </DimensionLayout>
@@ -104,6 +106,15 @@
         <Property name="text" type="java.lang.String" value="N&#x1ed9;i dung file:"/>
       </Properties>
     </Component>
+    <Component class="javax.swing.JTextField" name="txtFileName">
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNhapChuoi">
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNoiDungFile">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+      </Properties>
+    </Component>
     <Component class="javax.swing.JButton" name="btDocFileNhiPhan">
       <Properties>
         <Property name="text" type="java.lang.String" value="&#x110;&#x1ecd;c File nh&#x1ecb; ph&#xe2;n"/>
@@ -120,14 +131,6 @@
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btVietFileNhiPhanActionPerformed"/>
       </Events>
     </Component>
-    <Component class="javax.swing.JButton" name="btDocFileVanBan">
-      <Properties>
-        <Property name="text" type="java.lang.String" value="&#x110;&#x1ecd;c File v&#x103;n b&#x1ea3;n"/>
-      </Properties>
-      <Events>
-        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btDocFileVanBanActionPerformed"/>
-      </Events>
-    </Component>
     <Component class="javax.swing.JButton" name="btVietFileVanBan">
       <Properties>
         <Property name="text" type="java.lang.String" value="Ghi File v&#x103;n b&#x1ea3;n"/>
@@ -136,14 +139,13 @@
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btVietFileVanBanActionPerformed"/>
       </Events>
     </Component>
-    <Component class="javax.swing.JTextField" name="txtFileName">
-    </Component>
-    <Component class="javax.swing.JTextField" name="txtNhapChuoi">
-    </Component>
-    <Component class="javax.swing.JTextField" name="txtNoiDungFile">
+    <Component class="javax.swing.JButton" name="btDocFileVanBan">
       <Properties>
-        <Property name="editable" type="boolean" value="false"/>
+        <Property name="text" type="java.lang.String" value="&#x110;&#x1ecd;c File v&#x103;n b&#x1ea3;n"/>
       </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btDocFileVanBanActionPerformed"/>
+      </Events>
     </Component>
   </SubComponents>
 </Form>
