@@ -178,7 +178,7 @@ public class Bai2_3_2 extends javax.swing.JFrame {
             return;
         }
 
-        txtNoiDung.setText(noiDung.toString());
+//        txtNoiDung.setText(noiDung.toString());
         JOptionPane.showMessageDialog(this,
                 "Đã tách thành " + cacDoan.size() + " đoạn và ghi vào Mang.txt");
     }//GEN-LAST:event_btnDocFileActionPerformed

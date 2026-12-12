@@ -16,15 +16,15 @@ import javax.swing.JOptionPane;
  *
  * @author ubuntu
  */
-public class frmFile extends javax.swing.JFrame {
+public class Bai2_2 extends javax.swing.JFrame {
 
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmFile.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Bai2_2.class.getName());
 
     /**
      * Khởi tạo cửa sổ đọc/ghi file.
      * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
-    public frmFile() {
+    public Bai2_2() {
         initComponents();
     }
 
@@ -228,7 +228,7 @@ public class frmFile extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new frmFile().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new Bai2_2().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

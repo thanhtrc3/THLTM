@@ -14,15 +14,15 @@ import javax.swing.JOptionPane;
  *
  * @author ubuntu
  */
-public class frmThuMuc extends javax.swing.JFrame {
+public class Bai2_1 extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(frmThuMuc.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Bai2_1.class.getName());
 
     /**
      * Khởi tạo cửa sổ liệt kê thư mục.
      * Gọi initComponents() để tạo và sắp xếp các thành phần giao diện.
      */
-    public frmThuMuc() {
+    public Bai2_1() {
         initComponents();
     }
 
@@ -57,11 +57,7 @@ public class frmThuMuc extends javax.swing.JFrame {
         btnlietke.setText("Liệt kê danh sách file");
         btnlietke.addActionListener(this::btnlietkeActionPerformed);
 
-        list_file.setModel(new javax.swing.AbstractListModel<String>() {
-            String[] strings = { "Item 1", "Item 2", "Item 3", "Item 4", "Item 5" };
-            public int getSize() { return strings.length; }
-            public String getElementAt(int i) { return strings[i]; }
-        });
+        list_file.setToolTipText("");
         jScrollPane1.setViewportView(list_file);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
@@ -169,7 +165,7 @@ public class frmThuMuc extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new frmThuMuc().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new Bai2_1().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
